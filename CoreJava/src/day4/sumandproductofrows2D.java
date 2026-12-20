@@ -14,10 +14,13 @@ public class sumandproductofrows2D {
 		}
 		for(int i=0;i<col;i++) {
 			int sum=0;
+			int product=i;
 			for(int j=0;j<row;j++) {
 				sum+=arr[i][j];
+				product*=arr[i][j];
 			}
 			System.out.println(sum);
+			System.out.println(product);
 		}
 
 	}
